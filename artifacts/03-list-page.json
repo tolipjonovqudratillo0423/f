@@ -1,0 +1,12 @@
+{
+  "title": "Sport",
+  "href": "https://adm.sport.uz/jtdtests/JTDTestResult",
+  "text": "Tashkilot : Farg‘ona viloyati sport boshqarmasi ()\n\nFoydalanuvchi (Login) : Gto_200145748\n\nO'zbek tili\n\nGto_200145748\n\n9-sonli umumiy o`rta ta`lim maktabi\nJTD SINOVI\nHujjatlar\n(Ixtiyoriy) JTD sinovlari qatnashuvchilarini baholash\n(Ixtiyoriy) JTD sinovlari qatnashuvchilarini baholash\nJTD sinovi\n(Ixtiyoriy) JTD sinovlari qatnashuvchilarini baholash\n Orqaga\n2026\nBaholanmagan\nBaholangan\nHammasi\nUmumta`lim maktabi\nAmallar\n\t\nAriza ma'lumotlari\n\t\nSinov topshirish joyi\n\t\nJTD ma'lumoti\n\t\nIsh joyi/Sinfi\n\t\nSinovlar\n\t\nBall\n\t\nTana Massasi\n\t\nNatija darajasi\n\t\nSinov topshirilgan sana\n\t\nHolat\n\n\nMa'lumot topilmadi\nMa'lumotlar, 0 dan, 0 gacha.\n10\n20\n50\n100\nSahifadagi ma'lumotlar\n«\n‹\n1\n›\n»\n\n2026y. © version 1.0.34",
+  "sessionStorage": {
+    "user_info": "{\"OrgInfo\":\"Farg‘ona viloyati sport  boshqarmasi\",\"UserID\":3821,\"OrgID\":387,\"OrgINN\":\"309394065\",\"UserName\":\"Gto_200145748\",\"UserDisplayName\":\"9-sonli umumiy o`rta ta`lim maktabi\",\"Roles\":[\"JTDTestResultApprove\",\"JTDTestResultEdit\",\"JTDTestResultListOptionalView\",\"JTDTestResultListSchoolView\",\"JTDTestResultView\"],\"Date\":\"21042026\",\"AlertCount\":0,\"lang\":\"ru\",\"organizationtypeid\":2,\"oblastid\":13,\"EnableTwoFactor\":false,\"pinfl\":null}",
+    "adModalShown": "true"
+  },
+  "localStorage": {
+    "state": "{\"rules\":[{\"actions\":\"JTDTestResultApprove\",\"subject\":\"permissions\"},{\"actions\":\"JTDTestResultEdit\",\"subject\":\"permissions\"},{\"actions\":\"JTDTestResultListOptionalView\",\"subject\":\"permissions\"},{\"actions\":\"JTDTestResultListSchoolView\",\"subject\":\"permissions\"},{\"actions\":\"JTDTestResultView\",\"subject\":\"permissions\"}]}"
+  }
+}

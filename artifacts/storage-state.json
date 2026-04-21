@@ -1,0 +1,35 @@
+{
+  "cookies": [
+    {
+      "name": "smart_top",
+      "value": "1",
+      "domain": "adm.sport.uz",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "auth-token-adm",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJHdG9fMjAwMTQ1NzQ4IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6Ikd0b18yMDAxNDU3NDgiLCJuYW1lIjoiOS1zb25saSB1bXVtaXkgb2BydGEgdGFgbGltIG1ha3RhYmkiLCJ1c2VyaWQiOjM4MjEsIm9yZ2lkIjozODcsIm9yZ2lubiI6IjMwOTM5NDA2NSIsIm9yZ25hbWUiOiJGYXJn4oCYb25hIHZpbG95YXRpIHNwb3J0ICBib3NocWFybWFzaSIsImxhbmciOiJydSIsInNlc3Npb25JZCI6ImVhMjI3MTVkLTlmZjEtNGYzYi05M2U0LTk1MTY0ZWI1ZjAyZiIsImV4cCI6MTc3Njc3Mjc4NiwiaXNzIjoiaHR0cDovL2FkbS1hcGkuc3BvcnQudXoiLCJhdWQiOiJodHRwOi8vYWRtLWFwaS5zcG9ydC51eiJ9.AaAuwTz6unOwOCxw9aSJLINiHWW7LtZSyODh-p18GCQ",
+      "domain": ".sport.uz",
+      "path": "/",
+      "expires": 1776772788.60165,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://adm.sport.uz",
+      "localStorage": [
+        {
+          "name": "state",
+          "value": "{\"rules\":[{\"actions\":\"JTDTestResultApprove\",\"subject\":\"permissions\"},{\"actions\":\"JTDTestResultEdit\",\"subject\":\"permissions\"},{\"actions\":\"JTDTestResultListOptionalView\",\"subject\":\"permissions\"},{\"actions\":\"JTDTestResultListSchoolView\",\"subject\":\"permissions\"},{\"actions\":\"JTDTestResultView\",\"subject\":\"permissions\"}]}"
+        }
+      ]
+    }
+  ]
+}

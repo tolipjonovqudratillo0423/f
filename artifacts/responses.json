@@ -1,0 +1,72 @@
+[
+  {
+    "url": "https://adm-api.sport.uz/Account/SignIn",
+    "status": 200,
+    "ok": true,
+    "method": "POST",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://adm-api.sport.uz/Helper/GetGenderList?lang=ru",
+    "status": 200,
+    "ok": true,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://adm-api.sport.uz/Helper/GetAllJTDTestCategoryType?lang=undefined",
+    "status": 200,
+    "ok": true,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://adm-api.sport.uz/Oblast/GetAll?lang=ru",
+    "status": 200,
+    "ok": true,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://adm-api.sport.uz/gto/JTDTestCriteriaLevel/GetAll",
+    "status": 200,
+    "ok": true,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://adm-api.sport.uz/gto/JTDTestDirection/GetAll?lang=ru",
+    "status": 200,
+    "ok": true,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://adm-api.sport.uz/gto/JTDHelper/GetAllApplicationJtdTestType",
+    "status": 200,
+    "ok": true,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://adm-api.sport.uz/gto/JTDTestResult/GetList?applicantid=0&jtdtestdirectionid=0&jtdtestagecategoryid=0&jtdtestcategorytypeid=1&jtdtestcriterialevelid=0&statusid=0&organizationid=0&jtdoblastid=0&jtdregionid=0&Search=&SortColumn=&OrderType=asc&PageNumber=1&PageLimit=20&israted=false&isschool=true&docyear=2026&applicationjtdtesttypeid=2&fromdate=01.01.2026&todate=21.04.2026",
+    "status": 200,
+    "ok": true,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://adm-api.sport.uz/Region/GetAll?lang=ru&OblastID=13",
+    "status": 200,
+    "ok": true,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://adm-api.sport.uz/Helper/GetAllErpOrganizations?oblastid=13&regionid=188&organizationtypeid=0&schooltypeid=0&schoollegalformid=undefined",
+    "status": 200,
+    "ok": true,
+    "method": "GET",
+    "resourceType": "xhr"
+  }
+]

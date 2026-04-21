@@ -1,0 +1,11 @@
+{
+  "title": "Sport",
+  "href": "https://adm.sport.uz/login",
+  "text": "O'ZBEKISTON RESPUBLIKASI SPORT VAZIRLIGI\nKIRISH\n\nO‘z akkauntingizga kiring\n\nFoydalanuvchi (Login)\nParol\nParolni tiklash?\nKirish\nOneID",
+  "sessionStorage": {
+    "user_info": "{\"OrgInfo\":\"Farg‘ona viloyati sport  boshqarmasi\",\"UserID\":3821,\"OrgID\":387,\"OrgINN\":\"309394065\",\"UserName\":\"Gto_200145748\",\"UserDisplayName\":\"9-sonli umumiy o`rta ta`lim maktabi\",\"Roles\":[\"JTDTestResultApprove\",\"JTDTestResultEdit\",\"JTDTestResultListOptionalView\",\"JTDTestResultListSchoolView\",\"JTDTestResultView\"],\"Date\":\"21042026\",\"AlertCount\":0,\"lang\":\"ru\",\"organizationtypeid\":2,\"oblastid\":13,\"EnableTwoFactor\":false,\"pinfl\":null}"
+  },
+  "localStorage": {
+    "state": "{\"rules\":[{\"actions\":\"JTDTestResultApprove\",\"subject\":\"permissions\"},{\"actions\":\"JTDTestResultEdit\",\"subject\":\"permissions\"},{\"actions\":\"JTDTestResultListOptionalView\",\"subject\":\"permissions\"},{\"actions\":\"JTDTestResultListSchoolView\",\"subject\":\"permissions\"},{\"actions\":\"JTDTestResultView\",\"subject\":\"permissions\"}]}"
+  }
+}
